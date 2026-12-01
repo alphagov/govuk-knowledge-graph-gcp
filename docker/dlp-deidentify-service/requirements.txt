@@ -1,4 +1,4 @@
 functions-framework>=3.10.2
 google-cloud-dlp>=3.40.0
-google-auth>=2.62.0
+google-auth>=2.63.1
 Flask>=3.1.3
