@@ -1,4 +1,4 @@
-FROM ruby:4.0.7-alpine
+FROM ruby:4.0.9-alpine
 
 # build-base is needed for bundle to install ruby gems
 RUN apk --no-cache add \
