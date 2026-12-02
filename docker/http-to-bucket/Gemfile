@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
 gem "functions_framework", "~> 1.7"
-gem "google-cloud-storage", "~> 1.55"
+gem "google-cloud-storage", "~> 1.62"
 gem "jmespath", "~> 1.6"
 
 group :development, :test do
