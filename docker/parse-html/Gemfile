@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
 gem "functions_framework", "~> 1.7"
-gem "json", "~> 2.19"
+gem "json", "~> 3.2"
 gem "nokogiri", "~> 1.19"
 
 group :development, :test do
