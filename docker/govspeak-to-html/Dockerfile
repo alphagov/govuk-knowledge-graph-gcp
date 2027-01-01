@@ -1,4 +1,4 @@
-FROM ruby:4.0.9-bookworm
+FROM ruby:4.0.10-bookworm
 
 WORKDIR /usr/src/app
 COPY Gemfile* .
